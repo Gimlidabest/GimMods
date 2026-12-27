@@ -8,6 +8,6 @@ Addons for World of Warcraft 3.3.5a (Warmane).
 3. Start WoW and make sure the Gim addons are ticked on the AddOns screen.
 
 ## Update
-Double-click `GimUpdater.bat` in your WoW folder with the game closed. It checks this page for a newer version and installs it.
+Download GimMods.zip again from this page and extract it the same way. Your settings are kept.
 
 Current version: see `version.txt`.
